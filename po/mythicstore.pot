@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mythicstore 1.0.0\n"
+"Language: \n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Internet"
+msgstr ""
+
+msgid "Sound and video"
+msgstr ""
+
+msgid "Graphics"
+msgstr ""
+
+msgid "Office"
+msgstr ""
+
+msgid "Games"
+msgstr ""
+
+msgid "Programming"
+msgstr ""
+
+msgid "Education"
+msgstr ""
+
+msgid "System tools"
+msgstr ""
+
+msgid "Accessories"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Nothing found"
+msgstr ""
+
+msgid "Search applications"
+msgstr ""
+
+msgid "Categories"
+msgstr ""
+
+msgid "Our picks"
+msgstr ""
+
+msgid "Installed applications"
+msgstr ""
+
+msgid "Open a .flatpakref file"
+msgstr ""
+
+msgid "Add a Flatpak repository"
+msgstr ""
+
+msgid "Software sources"
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+msgid "Preferences"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Update"
+msgstr ""
+
+msgid "Install"
+msgstr ""
+
+msgid "Reviews"
+msgstr ""
+
+msgid "Apply these changes?"
+msgstr ""
+
+msgid "Continue"
+msgstr ""
+
+msgid "Another operation is in progress"
+msgstr ""
+
+msgid "Operation finished"
+msgstr ""
+
+msgid "Show Flatpak applications"
+msgstr ""
+
+msgid "Show Linux Mint reviews"
+msgstr ""

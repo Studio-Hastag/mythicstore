@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mythicstore 1.0.0\n"
+"Language: ja\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Internet"
+msgstr "インターネット"
+
+msgid "Sound and video"
+msgstr "サウンドとビデオ"
+
+msgid "Graphics"
+msgstr "グラフィックス"
+
+msgid "Office"
+msgstr "オフィス"
+
+msgid "Games"
+msgstr "ゲーム"
+
+msgid "Programming"
+msgstr "プログラミング"
+
+msgid "Education"
+msgstr "教育"
+
+msgid "System tools"
+msgstr "システムツール"
+
+msgid "Accessories"
+msgstr "アクセサリ"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Nothing found"
+msgstr "何も見つかりません"
+
+msgid "Search applications"
+msgstr "アプリを検索"
+
+msgid "Categories"
+msgstr "カテゴリ"
+
+msgid "Our picks"
+msgstr "おすすめ"
+
+msgid "Installed applications"
+msgstr "インストール済みアプリ"
+
+msgid "Open a .flatpakref file"
+msgstr ".flatpakref ファイルを開く"
+
+msgid "Add a Flatpak repository"
+msgstr "Flatpak リポジトリを追加"
+
+msgid "Software sources"
+msgstr "ソフトウェアソース"
+
+msgid "Refresh"
+msgstr "再読み込み"
+
+msgid "Preferences"
+msgstr "設定"
+
+msgid "Remove"
+msgstr "削除"
+
+msgid "Update"
+msgstr "更新"
+
+msgid "Install"
+msgstr "インストール"
+
+msgid "Reviews"
+msgstr "レビュー"
+
+msgid "Apply these changes?"
+msgstr "この変更を適用しますか？"
+
+msgid "Continue"
+msgstr "続行"
+
+msgid "Another operation is in progress"
+msgstr "別の操作が実行中です"
+
+msgid "Operation finished"
+msgstr "操作が完了しました"
+
+msgid "Show Flatpak applications"
+msgstr "Flatpak アプリを表示"
+
+msgid "Show Linux Mint reviews"
+msgstr "Linux Mint のレビューを表示"

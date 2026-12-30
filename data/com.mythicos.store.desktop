@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=MythicStore
+Comment=Install and remove applications
+Comment[fr]=Installer et supprimer des applications
+Exec=mythicstore %F
+Icon=com.mythicos.store
+Categories=System;PackageManager;
+MimeType=application/vnd.flatpak.ref;application/vnd.debian.binary-package;

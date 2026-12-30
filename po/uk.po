@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mythicstore 1.0.0\n"
+"Language: uk\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Internet"
+msgstr "Інтернет"
+
+msgid "Sound and video"
+msgstr "Звук і відео"
+
+msgid "Graphics"
+msgstr "Графіка"
+
+msgid "Office"
+msgstr "Офіс"
+
+msgid "Games"
+msgstr "Ігри"
+
+msgid "Programming"
+msgstr "Програмування"
+
+msgid "Education"
+msgstr "Освіта"
+
+msgid "System tools"
+msgstr "Системні інструменти"
+
+msgid "Accessories"
+msgstr "Приладдя"
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "Nothing found"
+msgstr "Нічого не знайдено"
+
+msgid "Search applications"
+msgstr "Пошук програм"
+
+msgid "Categories"
+msgstr "Категорії"
+
+msgid "Our picks"
+msgstr "Наш вибір"
+
+msgid "Installed applications"
+msgstr "Встановлені програми"
+
+msgid "Open a .flatpakref file"
+msgstr "Відкрити файл .flatpakref"
+
+msgid "Add a Flatpak repository"
+msgstr "Додати репозиторій Flatpak"
+
+msgid "Software sources"
+msgstr "Джерела програм"
+
+msgid "Refresh"
+msgstr "Оновити список"
+
+msgid "Preferences"
+msgstr "Налаштування"
+
+msgid "Remove"
+msgstr "Вилучити"
+
+msgid "Update"
+msgstr "Оновити"
+
+msgid "Install"
+msgstr "Встановити"
+
+msgid "Reviews"
+msgstr "Відгуки"
+
+msgid "Apply these changes?"
+msgstr "Застосувати ці зміни?"
+
+msgid "Continue"
+msgstr "Продовжити"
+
+msgid "Another operation is in progress"
+msgstr "Виконується інша операція"
+
+msgid "Operation finished"
+msgstr "Операцію завершено"
+
+msgid "Show Flatpak applications"
+msgstr "Показувати програми Flatpak"
+
+msgid "Show Linux Mint reviews"
+msgstr "Показувати відгуки Linux Mint"

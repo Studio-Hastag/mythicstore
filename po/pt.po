@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mythicstore 1.0.0\n"
+"Language: pt\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Internet"
+msgstr "Internet"
+
+msgid "Sound and video"
+msgstr "Som e vídeo"
+
+msgid "Graphics"
+msgstr "Gráficos"
+
+msgid "Office"
+msgstr "Escritório"
+
+msgid "Games"
+msgstr "Jogos"
+
+msgid "Programming"
+msgstr "Programação"
+
+msgid "Education"
+msgstr "Educação"
+
+msgid "System tools"
+msgstr "Ferramentas do sistema"
+
+msgid "Accessories"
+msgstr "Acessórios"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Nothing found"
+msgstr "Nada encontrado"
+
+msgid "Search applications"
+msgstr "Procurar aplicações"
+
+msgid "Categories"
+msgstr "Categorias"
+
+msgid "Our picks"
+msgstr "A nossa seleção"
+
+msgid "Installed applications"
+msgstr "Aplicações instaladas"
+
+msgid "Open a .flatpakref file"
+msgstr "Abrir um ficheiro .flatpakref"
+
+msgid "Add a Flatpak repository"
+msgstr "Adicionar um repositório Flatpak"
+
+msgid "Software sources"
+msgstr "Origens de software"
+
+msgid "Refresh"
+msgstr "Recarregar"
+
+msgid "Preferences"
+msgstr "Preferências"
+
+msgid "Remove"
+msgstr "Remover"
+
+msgid "Update"
+msgstr "Atualizar"
+
+msgid "Install"
+msgstr "Instalar"
+
+msgid "Reviews"
+msgstr "Críticas"
+
+msgid "Apply these changes?"
+msgstr "Aplicar estas alterações?"
+
+msgid "Continue"
+msgstr "Continuar"
+
+msgid "Another operation is in progress"
+msgstr "Outra operação está em curso"
+
+msgid "Operation finished"
+msgstr "Operação concluída"
+
+msgid "Show Flatpak applications"
+msgstr "Mostrar aplicações Flatpak"
+
+msgid "Show Linux Mint reviews"
+msgstr "Mostrar críticas do Linux Mint"

@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mythicstore 1.0.0\n"
+"Language: hi\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Internet"
+msgstr "इंटरनेट"
+
+msgid "Sound and video"
+msgstr "ध्वनि और वीडियो"
+
+msgid "Graphics"
+msgstr "ग्राफ़िक्स"
+
+msgid "Office"
+msgstr "कार्यालय"
+
+msgid "Games"
+msgstr "खेल"
+
+msgid "Programming"
+msgstr "प्रोग्रामिंग"
+
+msgid "Education"
+msgstr "शिक्षा"
+
+msgid "System tools"
+msgstr "सिस्टम औज़ार"
+
+msgid "Accessories"
+msgstr "सहायक उपकरण"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "Nothing found"
+msgstr "कुछ नहीं मिला"
+
+msgid "Search applications"
+msgstr "ऐप खोजें"
+
+msgid "Categories"
+msgstr "श्रेणियाँ"
+
+msgid "Our picks"
+msgstr "हमारी पसंद"
+
+msgid "Installed applications"
+msgstr "इंस्टॉल किए गए ऐप"
+
+msgid "Open a .flatpakref file"
+msgstr ".flatpakref फ़ाइल खोलें"
+
+msgid "Add a Flatpak repository"
+msgstr "Flatpak रिपॉज़िटरी जोड़ें"
+
+msgid "Software sources"
+msgstr "सॉफ़्टवेयर स्रोत"
+
+msgid "Refresh"
+msgstr "ताज़ा करें"
+
+msgid "Preferences"
+msgstr "प्राथमिकताएँ"
+
+msgid "Remove"
+msgstr "हटाएँ"
+
+msgid "Update"
+msgstr "अपडेट करें"
+
+msgid "Install"
+msgstr "इंस्टॉल करें"
+
+msgid "Reviews"
+msgstr "समीक्षाएँ"
+
+msgid "Apply these changes?"
+msgstr "ये बदलाव लागू करें?"
+
+msgid "Continue"
+msgstr "जारी रखें"
+
+msgid "Another operation is in progress"
+msgstr "एक और कार्य चल रहा है"
+
+msgid "Operation finished"
+msgstr "कार्य पूरा हुआ"
+
+msgid "Show Flatpak applications"
+msgstr "Flatpak ऐप दिखाएँ"
+
+msgid "Show Linux Mint reviews"
+msgstr "Linux Mint की समीक्षाएँ दिखाएँ"

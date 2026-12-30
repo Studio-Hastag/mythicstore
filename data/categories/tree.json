@@ -1,0 +1,360 @@
+[
+ {
+  "name": "Installed Applications",
+  "icon": "",
+  "lists": [],
+  "sections": [],
+  "subs": []
+ },
+ {
+  "name": "Internet",
+  "icon": "mintinstall-web-symbolic",
+  "lists": [],
+  "sections": [],
+  "subs": [
+   {
+    "name": "Web",
+    "icon": "mintinstall-web-symbolic",
+    "lists": [
+     "internet-web.list"
+    ],
+    "sections": [
+     "web",
+     "net"
+    ],
+    "subs": []
+   },
+   {
+    "name": "Email",
+    "icon": "mintinstall-email-symbolic",
+    "lists": [
+     "internet-email.list"
+    ],
+    "sections": [
+     "mail"
+    ],
+    "subs": []
+   },
+   {
+    "name": "Chat",
+    "icon": "mintinstall-chat-symbolic",
+    "lists": [
+     "internet-chat.list"
+    ],
+    "sections": [],
+    "subs": []
+   },
+   {
+    "name": "File sharing",
+    "icon": "mintinstall-share-symbolic",
+    "lists": [
+     "internet-filesharing.list"
+    ],
+    "sections": [],
+    "subs": []
+   }
+  ]
+ },
+ {
+  "name": "Sound and video",
+  "icon": "mintinstall-music-symbolic",
+  "lists": [
+   "sound-video.list"
+  ],
+  "sections": [],
+  "subs": [
+   {
+    "name": "Sound",
+    "icon": "mintinstall-music-symbolic",
+    "lists": [],
+    "sections": [
+     "sound"
+    ],
+    "subs": []
+   },
+   {
+    "name": "Video",
+    "icon": "mintinstall-video-symbolic",
+    "lists": [],
+    "sections": [
+     "video"
+    ],
+    "subs": []
+   }
+  ]
+ },
+ {
+  "name": "Graphics",
+  "icon": "mintinstall-drawing-symbolic",
+  "lists": [
+   "graphics.list"
+  ],
+  "sections": [
+   "graphics"
+  ],
+  "subs": [
+   {
+    "name": "3D",
+    "icon": "mintinstall-3d-symbolic",
+    "lists": [
+     "graphics-3d.list"
+    ],
+    "sections": [],
+    "subs": []
+   },
+   {
+    "name": "Drawing",
+    "icon": "mintinstall-drawing-symbolic",
+    "lists": [
+     "graphics-drawing.list"
+    ],
+    "sections": [],
+    "subs": []
+   },
+   {
+    "name": "Photography",
+    "icon": "mintinstall-photo-symbolic",
+    "lists": [
+     "graphics-photography.list"
+    ],
+    "sections": [],
+    "subs": []
+   },
+   {
+    "name": "Publishing",
+    "icon": "mintinstall-publishing-symbolic",
+    "lists": [
+     "graphics-publishing.list"
+    ],
+    "sections": [],
+    "subs": []
+   },
+   {
+    "name": "Scanning",
+    "icon": "mintinstall-scanning-symbolic",
+    "lists": [
+     "graphics-scanning.list"
+    ],
+    "sections": [],
+    "subs": []
+   },
+   {
+    "name": "Viewers",
+    "icon": "mintinstall-viewers-symbolic",
+    "lists": [
+     "graphics-viewers.list"
+    ],
+    "sections": [],
+    "subs": []
+   }
+  ]
+ },
+ {
+  "name": "Office",
+  "icon": "mintinstall-office-symbolic",
+  "lists": [],
+  "sections": [
+   "office",
+   "editors"
+  ],
+  "subs": []
+ },
+ {
+  "name": "Games",
+  "icon": "mintinstall-games-symbolic",
+  "lists": [
+   "games.list"
+  ],
+  "sections": [
+   "games"
+  ],
+  "subs": [
+   {
+    "name": "Board games",
+    "icon": "mintinstall-board-symbolic",
+    "lists": [
+     "games-board.list"
+    ],
+    "sections": [],
+    "subs": []
+   },
+   {
+    "name": "First-person",
+    "icon": "mintinstall-fps-symbolic",
+    "lists": [
+     "games-fps.list"
+    ],
+    "sections": [],
+    "subs": []
+   },
+   {
+    "name": "Real-time strategy",
+    "icon": "mintinstall-rts-symbolic",
+    "lists": [
+     "games-rts.list"
+    ],
+    "sections": [],
+    "subs": []
+   },
+   {
+    "name": "Turn-based strategy",
+    "icon": "mintinstall-tbs-symbolic",
+    "lists": [
+     "games-tbs.list"
+    ],
+    "sections": [],
+    "subs": []
+   },
+   {
+    "name": "Emulators",
+    "icon": "mintinstall-emulator-symbolic",
+    "lists": [
+     "games-emulators.list"
+    ],
+    "sections": [],
+    "subs": []
+   },
+   {
+    "name": "Simulation and racing",
+    "icon": "mintinstall-sim-symbolic",
+    "lists": [
+     "games-simulations.list"
+    ],
+    "sections": [],
+    "subs": []
+   }
+  ]
+ },
+ {
+  "name": "Accessories",
+  "icon": "mintinstall-accessories-symbolic",
+  "lists": [],
+  "sections": [
+   "accessories",
+   "utils"
+  ],
+  "subs": []
+ },
+ {
+  "name": "System tools",
+  "icon": "mintinstall-system-symbolic",
+  "lists": [
+   "system-tools.list"
+  ],
+  "sections": [
+   "system",
+   "admin"
+  ],
+  "subs": []
+ },
+ {
+  "name": "Fonts",
+  "icon": "mintinstall-fonts-symbolic",
+  "lists": [
+   "fonts.list"
+  ],
+  "sections": [
+   "fonts"
+  ],
+  "subs": []
+ },
+ {
+  "name": "Science and Education",
+  "icon": "mintinstall-science-symbolic",
+  "lists": [
+   "education.list"
+  ],
+  "sections": [],
+  "subs": [
+   {
+    "name": "Science",
+    "icon": "mintinstall-science-symbolic",
+    "lists": [],
+    "sections": [
+     "science"
+    ],
+    "subs": []
+   },
+   {
+    "name": "Maths",
+    "icon": "mintinstall-maths-symbolic",
+    "lists": [],
+    "sections": [
+     "math"
+    ],
+    "subs": []
+   },
+   {
+    "name": "Education",
+    "icon": "mintinstall-education-symbolic",
+    "lists": [],
+    "sections": [
+     "education"
+    ],
+    "subs": []
+   },
+   {
+    "name": "Electronics",
+    "icon": "mintinstall-electronic-symbolic",
+    "lists": [],
+    "sections": [
+     "electronics"
+    ],
+    "subs": []
+   }
+  ]
+ },
+ {
+  "name": "Programming",
+  "icon": "mintinstall-programming-symbolic",
+  "lists": [],
+  "sections": [
+   "devel"
+  ],
+  "subs": [
+   {
+    "name": "Java",
+    "icon": "mintinstall-java-symbolic",
+    "lists": [],
+    "sections": [
+     "java"
+    ],
+    "subs": []
+   },
+   {
+    "name": "PHP",
+    "icon": "mintinstall-php-symbolic",
+    "lists": [],
+    "sections": [
+     "php"
+    ],
+    "subs": []
+   },
+   {
+    "name": "Python",
+    "icon": "mintinstall-python-symbolic",
+    "lists": [],
+    "sections": [
+     "python"
+    ],
+    "subs": []
+   },
+   {
+    "name": "Essentials",
+    "icon": "xsi-favorites-app-symbolic",
+    "lists": [
+     "development-essentials.list"
+    ],
+    "sections": [],
+    "subs": []
+   }
+  ]
+ },
+ {
+  "name": "All Applications",
+  "icon": "mintinstall-all-symbolic",
+  "lists": [],
+  "sections": [],
+  "subs": []
+ }
+]

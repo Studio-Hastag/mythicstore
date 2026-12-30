@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mythicstore 1.0.0\n"
+"Language: id\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Internet"
+msgstr "Internet"
+
+msgid "Sound and video"
+msgstr "Suara dan video"
+
+msgid "Graphics"
+msgstr "Grafis"
+
+msgid "Office"
+msgstr "Perkantoran"
+
+msgid "Games"
+msgstr "Permainan"
+
+msgid "Programming"
+msgstr "Pemrograman"
+
+msgid "Education"
+msgstr "Pendidikan"
+
+msgid "System tools"
+msgstr "Perkakas sistem"
+
+msgid "Accessories"
+msgstr "Aksesori"
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "Nothing found"
+msgstr "Tidak ditemukan"
+
+msgid "Search applications"
+msgstr "Cari aplikasi"
+
+msgid "Categories"
+msgstr "Kategori"
+
+msgid "Our picks"
+msgstr "Pilihan kami"
+
+msgid "Installed applications"
+msgstr "Aplikasi terpasang"
+
+msgid "Open a .flatpakref file"
+msgstr "Buka berkas .flatpakref"
+
+msgid "Add a Flatpak repository"
+msgstr "Tambah repositori Flatpak"
+
+msgid "Software sources"
+msgstr "Sumber perangkat lunak"
+
+msgid "Refresh"
+msgstr "Segarkan"
+
+msgid "Preferences"
+msgstr "Preferensi"
+
+msgid "Remove"
+msgstr "Hapus"
+
+msgid "Update"
+msgstr "Perbarui"
+
+msgid "Install"
+msgstr "Pasang"
+
+msgid "Reviews"
+msgstr "Ulasan"
+
+msgid "Apply these changes?"
+msgstr "Terapkan perubahan ini?"
+
+msgid "Continue"
+msgstr "Lanjutkan"
+
+msgid "Another operation is in progress"
+msgstr "Operasi lain sedang berjalan"
+
+msgid "Operation finished"
+msgstr "Operasi selesai"
+
+msgid "Show Flatpak applications"
+msgstr "Tampilkan aplikasi Flatpak"
+
+msgid "Show Linux Mint reviews"
+msgstr "Tampilkan ulasan Linux Mint"

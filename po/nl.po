@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mythicstore 1.0.0\n"
+"Language: nl\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Internet"
+msgstr "Internet"
+
+msgid "Sound and video"
+msgstr "Geluid en video"
+
+msgid "Graphics"
+msgstr "Grafisch"
+
+msgid "Office"
+msgstr "Kantoor"
+
+msgid "Games"
+msgstr "Spellen"
+
+msgid "Programming"
+msgstr "Programmeren"
+
+msgid "Education"
+msgstr "Onderwijs"
+
+msgid "System tools"
+msgstr "Systeemhulpmiddelen"
+
+msgid "Accessories"
+msgstr "Accessoires"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Nothing found"
+msgstr "Niets gevonden"
+
+msgid "Search applications"
+msgstr "Toepassingen zoeken"
+
+msgid "Categories"
+msgstr "Categorieën"
+
+msgid "Our picks"
+msgstr "Onze selectie"
+
+msgid "Installed applications"
+msgstr "Geïnstalleerde toepassingen"
+
+msgid "Open a .flatpakref file"
+msgstr "Een .flatpakref-bestand openen"
+
+msgid "Add a Flatpak repository"
+msgstr "Flatpak-pakketbron toevoegen"
+
+msgid "Software sources"
+msgstr "Softwarebronnen"
+
+msgid "Refresh"
+msgstr "Vernieuwen"
+
+msgid "Preferences"
+msgstr "Voorkeuren"
+
+msgid "Remove"
+msgstr "Verwijderen"
+
+msgid "Update"
+msgstr "Bijwerken"
+
+msgid "Install"
+msgstr "Installeren"
+
+msgid "Reviews"
+msgstr "Recensies"
+
+msgid "Apply these changes?"
+msgstr "Deze wijzigingen toepassen?"
+
+msgid "Continue"
+msgstr "Doorgaan"
+
+msgid "Another operation is in progress"
+msgstr "Er is al een andere bewerking bezig"
+
+msgid "Operation finished"
+msgstr "Bewerking voltooid"
+
+msgid "Show Flatpak applications"
+msgstr "Flatpak-toepassingen tonen"
+
+msgid "Show Linux Mint reviews"
+msgstr "Recensies van Linux Mint tonen"

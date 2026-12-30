@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mythicstore 1.0.0\n"
+"Language: vi\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Internet"
+msgstr "Internet"
+
+msgid "Sound and video"
+msgstr "Âm thanh và video"
+
+msgid "Graphics"
+msgstr "Đồ họa"
+
+msgid "Office"
+msgstr "Văn phòng"
+
+msgid "Games"
+msgstr "Trò chơi"
+
+msgid "Programming"
+msgstr "Lập trình"
+
+msgid "Education"
+msgstr "Giáo dục"
+
+msgid "System tools"
+msgstr "Công cụ hệ thống"
+
+msgid "Accessories"
+msgstr "Phụ kiện"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Nothing found"
+msgstr "Không tìm thấy gì"
+
+msgid "Search applications"
+msgstr "Tìm ứng dụng"
+
+msgid "Categories"
+msgstr "Danh mục"
+
+msgid "Our picks"
+msgstr "Lựa chọn của chúng tôi"
+
+msgid "Installed applications"
+msgstr "Ứng dụng đã cài"
+
+msgid "Open a .flatpakref file"
+msgstr "Mở tệp .flatpakref"
+
+msgid "Add a Flatpak repository"
+msgstr "Thêm kho Flatpak"
+
+msgid "Software sources"
+msgstr "Nguồn phần mềm"
+
+msgid "Refresh"
+msgstr "Làm mới"
+
+msgid "Preferences"
+msgstr "Tùy chỉnh"
+
+msgid "Remove"
+msgstr "Gỡ bỏ"
+
+msgid "Update"
+msgstr "Cập nhật"
+
+msgid "Install"
+msgstr "Cài đặt"
+
+msgid "Reviews"
+msgstr "Đánh giá"
+
+msgid "Apply these changes?"
+msgstr "Áp dụng các thay đổi này?"
+
+msgid "Continue"
+msgstr "Tiếp tục"
+
+msgid "Another operation is in progress"
+msgstr "Một thao tác khác đang chạy"
+
+msgid "Operation finished"
+msgstr "Đã hoàn tất thao tác"
+
+msgid "Show Flatpak applications"
+msgstr "Hiện ứng dụng Flatpak"
+
+msgid "Show Linux Mint reviews"
+msgstr "Hiện đánh giá của Linux Mint"

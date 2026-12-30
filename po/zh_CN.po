@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mythicstore 1.0.0\n"
+"Language: zh_CN\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Internet"
+msgstr "互联网"
+
+msgid "Sound and video"
+msgstr "影音"
+
+msgid "Graphics"
+msgstr "图形"
+
+msgid "Office"
+msgstr "办公"
+
+msgid "Games"
+msgstr "游戏"
+
+msgid "Programming"
+msgstr "编程"
+
+msgid "Education"
+msgstr "教育"
+
+msgid "System tools"
+msgstr "系统工具"
+
+msgid "Accessories"
+msgstr "附件"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Nothing found"
+msgstr "未找到任何内容"
+
+msgid "Search applications"
+msgstr "搜索应用"
+
+msgid "Categories"
+msgstr "分类"
+
+msgid "Our picks"
+msgstr "精选推荐"
+
+msgid "Installed applications"
+msgstr "已安装的应用"
+
+msgid "Open a .flatpakref file"
+msgstr "打开 .flatpakref 文件"
+
+msgid "Add a Flatpak repository"
+msgstr "添加 Flatpak 软件仓库"
+
+msgid "Software sources"
+msgstr "软件源"
+
+msgid "Refresh"
+msgstr "刷新"
+
+msgid "Preferences"
+msgstr "首选项"
+
+msgid "Remove"
+msgstr "卸载"
+
+msgid "Update"
+msgstr "更新"
+
+msgid "Install"
+msgstr "安装"
+
+msgid "Reviews"
+msgstr "评价"
+
+msgid "Apply these changes?"
+msgstr "应用这些更改？"
+
+msgid "Continue"
+msgstr "继续"
+
+msgid "Another operation is in progress"
+msgstr "另一项操作正在进行"
+
+msgid "Operation finished"
+msgstr "操作完成"
+
+msgid "Show Flatpak applications"
+msgstr "显示 Flatpak 应用"
+
+msgid "Show Linux Mint reviews"
+msgstr "显示 Linux Mint 评价"

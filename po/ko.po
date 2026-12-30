@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mythicstore 1.0.0\n"
+"Language: ko\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Internet"
+msgstr "인터넷"
+
+msgid "Sound and video"
+msgstr "음악과 비디오"
+
+msgid "Graphics"
+msgstr "그래픽"
+
+msgid "Office"
+msgstr "오피스"
+
+msgid "Games"
+msgstr "게임"
+
+msgid "Programming"
+msgstr "프로그래밍"
+
+msgid "Education"
+msgstr "교육"
+
+msgid "System tools"
+msgstr "시스템 도구"
+
+msgid "Accessories"
+msgstr "보조 프로그램"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Nothing found"
+msgstr "결과 없음"
+
+msgid "Search applications"
+msgstr "앱 검색"
+
+msgid "Categories"
+msgstr "분류"
+
+msgid "Our picks"
+msgstr "추천 앱"
+
+msgid "Installed applications"
+msgstr "설치된 앱"
+
+msgid "Open a .flatpakref file"
+msgstr ".flatpakref 파일 열기"
+
+msgid "Add a Flatpak repository"
+msgstr "Flatpak 저장소 추가"
+
+msgid "Software sources"
+msgstr "소프트웨어 소스"
+
+msgid "Refresh"
+msgstr "새로 고침"
+
+msgid "Preferences"
+msgstr "기본 설정"
+
+msgid "Remove"
+msgstr "제거"
+
+msgid "Update"
+msgstr "업데이트"
+
+msgid "Install"
+msgstr "설치"
+
+msgid "Reviews"
+msgstr "리뷰"
+
+msgid "Apply these changes?"
+msgstr "이 변경 사항을 적용할까요?"
+
+msgid "Continue"
+msgstr "계속"
+
+msgid "Another operation is in progress"
+msgstr "다른 작업이 진행 중입니다"
+
+msgid "Operation finished"
+msgstr "작업 완료"
+
+msgid "Show Flatpak applications"
+msgstr "Flatpak 앱 표시"
+
+msgid "Show Linux Mint reviews"
+msgstr "Linux Mint 리뷰 표시"
