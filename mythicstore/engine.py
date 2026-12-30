@@ -159,6 +159,23 @@ class Catalogue:
         refs = self.refs()
         return [a for a in self.apps.values() if (a["pkg"] in refs if a["kind"] == "flatpak" else self.is_installed(a))]
 
+# Applications APT installées via MythicStore (lu par mythicos-backup)
+INSTALLED = os.path.join(GLib.get_user_data_dir(), "mythicstore", "installed")
+
+def record(name, present):
+    try:
+        os.makedirs(os.path.dirname(INSTALLED), exist_ok=True)
+        try:
+            with open(INSTALLED) as f:
+                names = set(f.read().split())
+        except FileNotFoundError:
+            names = set()
+        names.add(name) if present else names.discard(name)
+        with open(INSTALLED, "w") as f:
+            f.writelines(n + "\n" for n in sorted(names))
+    except OSError as e:
+        print(e)
+
 class Task:
     """Une transaction dans un fil séparé. progress(0-100), confirm(lignes)->bool, done(erreur)."""
     def __init__(self, catalogue, progress, confirm, done):
@@ -203,6 +220,8 @@ class Task:
             res = go(bits(Pk.TransactionFlagEnum.ONLY_TRUSTED))
             if res.get_error_code():
                 raise RuntimeError(res.get_error_code().get_details())
+            if action != "update":
+                record(a["pkg"], action == "install")
 
     def _flatpak(self, add):
         t = Flatpak.Transaction.new_for_installation(self.cat.flatpak, self.cancel)
